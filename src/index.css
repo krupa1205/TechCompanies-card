@@ -124,7 +124,7 @@ body {
   color: #8b8b8b;
 }
 
-/* ✅ Responsive adjustments */
+
 @media (max-width: 1200px) {
   .card {
     flex: 1 1 calc(25% - 30px); /* 4 per row */
