@@ -22,7 +22,7 @@ body {
   justify-content: center; /* centers the row */
 }
 
-/* ✅ Fix width so exactly 5 cards fit per row */
+
 .card {
   flex: 1 1 calc(20% - 30px); /* 5 cards per row, accounting for gap */
   max-width: calc(20% - 30px);
